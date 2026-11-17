@@ -32,6 +32,8 @@ This repository holds integrations, examples, and proof-of-concepts that work wi
 - [OPA Academy Course Samples](./academy-samples)
 - [GraphQL API Authorization (Apollo)](./graphql-apollo-example)
 - [Apigee API Authorization](./opa-apigee-demo)
+- [AuthZEN Interop](./authzen)
+- [WebAssembly](./wasm)
 
 For a comprehensive list of integrations, see the OPA [ecosystem](https://www.openpolicyagent.org/docs/latest/ecosystem/) page.
 
